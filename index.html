@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>San Valentín</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- MUSICA -->
+<audio autoplay loop>
+<source src="https://files.freemusicarchive.org/storage-freemusicarchive-org/music/no_curator/Kai_Engel/Irsens_Tale/Kai_Engel_-_04_-_Moonlight_Reprise.mp3">
+</audio>
+<audio id="musica" loop>
+<source src="cancion.mp3" type="audio/mpeg">
+</audio>
+
+<div class="fondo" id="fondo"></div>
+
+<button class="abrir" onclick="abrirCarta()">Abrir carta 💌</button>
+
+<div class="sobre" id="sobre"></div>
+
+<div class="card" id="card">
+
+<div class="texto">
+
+<h1 class="nombre">Para candy ❤️</h1>
+
+<p>
+Si pudiera elegir un lugar seguro, sería a tu lado.
+</p>
+
+<p>
+Cuanto más tiempo estoy contigo más te amo.
+</p>
+
+<p>— I Love You</p>
+
+<p>
+Mi amor por ti comenzó hace...
+<br>
+<span id="tiempo"></span>
+</p>
+
+</div>
+
+<div class="arbol">
+<div class="tronco"></div>
+<div class="corazones" id="corazones"></div>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

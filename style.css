@@ -1,0 +1,154 @@
+body{
+margin:0;
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(#ff4f87,#ff7aa2);
+font-family:Arial;
+overflow:hidden;
+}
+
+/* FONDO CORAZONES */
+
+.fondo{
+position:absolute;
+width:100%;
+height:100%;
+z-index:-1;
+}
+
+.corazonFondo{
+position:absolute;
+animation:flotar 6s linear infinite;
+}
+
+@keyframes flotar{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-10vh);}
+}
+
+/* BOTON */
+
+.abrir{
+position:absolute;
+top:50%;
+left:50%;
+transform:translate(-50%, -50%);
+padding:15px 30px;
+font-size:22px;
+border:none;
+border-radius:10px;
+background:white;
+cursor:pointer;
+z-index:10;
+}
+
+/* SOBRE */
+
+.sobre{
+width:220px;
+height:140px;
+background:white;
+position:absolute;
+transition:1s;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.sobre.abierto{
+transform:translateY(-220px) rotate(15deg);
+opacity:0;
+}
+
+/* CARTA */
+
+.card{
+width:80%;
+background:#efe4d6;
+padding:30px;
+border-radius:20px;
+display:flex;
+justify-content:space-between;
+opacity:0;
+transform:scale(0);
+transition:1s;
+}
+
+.card.activa{
+opacity:1;
+transform:scale(1);
+}
+
+/* TEXTO */
+
+.texto{
+width:50%;
+}
+
+.nombre{
+animation:latido 1.5s infinite;
+color:#ff4f87;
+}
+
+@keyframes latido{
+0%,100%{ transform:scale(1);}
+50%{ transform:scale(1.1);}
+}
+
+/* ARBOL */
+
+.arbol{
+position:relative;
+width:250px;
+height:260px;
+}
+
+.tronco{
+width:25px;
+height:90px;
+background:linear-gradient(#8b4513,#5a2e0c);
+position:absolute;
+bottom:0;
+left:112px;
+border-radius:5px;
+}
+
+.corazones{
+position:absolute;
+top:0;
+left:0;
+width:250px;
+height:220px;
+transform:scale(0);
+transition:1s;
+}
+
+.corazones.activo{
+transform:scale(1);
+}
+
+.corazon{
+position:absolute;
+animation: latir 3s infinite;
+transition: 0.3s;
+}
+
+@keyframes latir{
+0%,100%{ transform:scale(1);}
+50%{ transform:scale(1.3);}
+}
+
+/* PETALOS */
+
+.petalo{
+position:absolute;
+top:-20px;
+font-size:20px;
+animation:petalos 6s linear infinite;
+}
+
+@keyframes petalos{
+0%{ transform:translateY(0);}
+100%{ transform:translateY(110vh);}
+}
